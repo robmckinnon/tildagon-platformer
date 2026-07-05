@@ -1,0 +1,7 @@
+{
+  "callable": "AidenBadge",
+  "name": "Tildagon Platformer",
+  "path": "apps.aiden_badge.app",
+  "category": "Games",
+  "hidden": false
+}
