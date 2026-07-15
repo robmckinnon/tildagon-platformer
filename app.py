@@ -48,7 +48,7 @@ TUTORIAL_TIPS = [
 ]
 
 
-class AidenBadge(app.App):
+class AidenPlatformer(app.App):
     def __init__(self):
         super().__init__()
         self.button_states = Buttons(self)
@@ -602,4 +602,4 @@ class AidenBadge(app.App):
         ctx.restore()
 
 
-__app_export__ = AidenBadge
+__app_export__ = AidenPlatformer
