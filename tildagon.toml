@@ -1,0 +1,27 @@
+[app]
+# The name of your app as displayed in the menu.
+name = "Platformer"
+
+# The submenu where your app should appear.
+# One of: "Badge", "Music", "Media", "Apps", "Games", "Background", "Pattern"
+category = "Games"
+
+# Fallback for older firmware that predates the newer categories.
+# One of: "Badge", "Music", "Apps"
+menu = "Apps"
+
+[metadata]
+# Nickname of the author. Max 32 characters.
+author = "aidensonfire"
+
+# License as an SPDX identifier: https://spdx.org/licenses/
+license = "LGPL-3.0-only"
+
+# URL to the repository of this app.
+url = "https://github.com/robmckinnon/tildagon-platformer"
+
+# Description of the app. Max 140 characters.
+description = "Blocky endless platformer for the Tildagon badge. Run, jump, stomp enemies, dodge spikes, crouch under walls, beat your high score."
+
+# Version number. Increase to publish a new version.
+version = "0.0.1"

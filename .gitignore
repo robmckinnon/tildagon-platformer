@@ -1,4 +1,7 @@
 __pycache__/
 platformer\ game/
+apps.aiden_badge.app/
 __init__.py
 metadata.json
+*.bak
+CLAUDE.md
