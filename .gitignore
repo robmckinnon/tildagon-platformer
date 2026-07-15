@@ -1,2 +1,4 @@
 __pycache__/
 platformer\ game/
+__init__.py
+metadata.json
